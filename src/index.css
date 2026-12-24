@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Ana Tema Ayarları */
+body {
+  background-color: #09090b; /* Zinc-950 */
+  color: #f4f4f5; /* Zinc-100 */
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Courier New', Courier, monospace;
+  cursor: none; /* Kedi imleci için varsayılanı kapattık */
+}
+
+/* Modern ve İnce Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a; /* Zinc-800 */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff41; /* Z3hir Green */
+}
